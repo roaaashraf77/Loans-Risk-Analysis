@@ -1,6 +1,11 @@
 # Loans Risk Analysis (Python + Power BI)
 
-Cleaning and first-pass analysis of a loan-level dataset in Python, plus a one-page Power BI dashboard using the same loan fields. The Python work is in `Loans_Project.ipynb`; the dashboard is `Loans_Dashboard.pbix`.
+Cleaning and first-pass analysis of a loan-level dataset in Python, plus a one-page Power BI dashboard using the same loan fields. The Python work is in `Loans_Project.ipynb`; the dashboard is a Power BI file you can download below.
+
+## Files
+
+- [`Loans_Project.ipynb`](https://github.com/roaaashraf77/Loans-Risk-Analysis/blob/main/Loans_Project.ipynb) - the Python notebook, in this repository.
+- [Download the Power BI dashboard (zip)](https://github.com/user-attachments/files/36049083/2-Loans_Dashboard.zip) - the .pbix file, zipped, hosted as a GitHub download rather than as a file in this repository.
 
 ## The data
 
@@ -26,7 +31,7 @@ Cleaning and first-pass analysis of a loan-level dataset in Python, plus a one-p
 
 ## The dashboard
 
-`Loans_Dashboard.pbix` is a one-page Power BI report: KPI cards for total loans, total payments, default rate, paid rate, total loan amount, average annual income, average interest rate, average DTI and average installment, with breakdowns by grade, purpose, term, loan status, state and home ownership.
+The Power BI report (download link above) is a single page: KPI cards for total loans, total payments, default rate, paid rate, total loan amount, average annual income, average interest rate, average DTI and average installment, with breakdowns by grade, purpose, term, loan status, state and home ownership.
 
 ## Tools
 
