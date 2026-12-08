@@ -22,7 +22,7 @@ Cleaning and first-pass analysis of a loan-level dataset in Python, plus a one-p
 - 38,576 loans and 23 columns, with no duplicate rows and no missing values.
 - Median annual income 60,000, median loan amount 10,000, median interest rate 11.86%, median DTI 0.134.
 - Outliers by the IQR rule: 4.73% of annual incomes, 3.13% of loan amounts, 0.20% of interest rates, and none in DTI.
-- 18,728 rows have a last payment date earlier than the issue date. The source file mixes date formats (`11/2/2021` and `25-02-2021`), which is the likely cause, so those dates need fixing before any time-based analysis.
+- 18,728 rows have a last payment date earlier than the issue date. The source file uses inconsistent date formats (both `11/2/2021` and `25-02-2021`), which is the likely cause, so those dates need fixing before any time-based analysis.
 
 ## The dashboard
 
